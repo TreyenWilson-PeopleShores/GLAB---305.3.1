@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="78dcb28c-01ae-4a55-91fa-f674067e1a87" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="package-info" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="3B8IClMOq418wiQYdqCE1ohQlgl" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AccessBook.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/treyen.wilson/OneDrive - Accenture/Canvas/Assingments/Week - 12/Wednesday/GLAB - 305.3.1 - Building Java CRUD application using DAO pattern, OOP concept and JDBC/GLAB - 305.3.1 - Building Java CRUD application using DAO pattern OOP concept and JDBC/src/main/java/org/example/Main.java&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\treyen.wilson\OneDrive - Accenture\Canvas\Assingments\Week - 12\Wednesday\GLAB - 305.3.1 - Building Java CRUD application using DAO pattern, OOP concept and JDBC\GLAB - 305.3.1 - Building Java CRUD application using DAO pattern OOP concept and JDBC\src\main\java" />
+      <recent name="C:\Users\treyen.wilson\OneDrive - Accenture\Canvas\Assingments\Week - 12\Wednesday\GLAB - 305.3.1 - Building Java CRUD application using DAO pattern, OOP concept and JDBC\GLAB - 305.3.1 - Building Java CRUD application using DAO pattern OOP concept and JDBC\src\main" />
+      <recent name="C:\Users\treyen.wilson\OneDrive - Accenture\Canvas\Assingments\Week - 12\Wednesday\GLAB - 305.3.1 - Building Java CRUD application using DAO pattern, OOP concept and JDBC\GLAB - 305.3.1 - Building Java CRUD application using DAO pattern OOP concept and JDBC\src" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="AccessBook" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Runner.AccessBook" />
+      <module name="GLAB-305.3.1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Runner.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.AccessBook" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="78dcb28c-01ae-4a55-91fa-f674067e1a87" name="Changes" comment="" />
+      <created>1773864146161</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773864146161</updated>
+    </task>
+    <servers />
+  </component>
+</project>
